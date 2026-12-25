@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -59,23 +59,42 @@
             text-decoration: underline;
         }
 
-        /* Contact Section */
+        /* Main Container */
         .contact-container {
-            max-width: 650px;
-            margin: 60px auto;
+            max-width: 950px;
+            margin: 50px auto;
             padding: 0 20px;
         }
 
-        .contact-box {
-            background: white;
-            padding: 40px 30px;
-            border-radius: 12px;
+        /* Section Heading */
+        .section-heading {
             text-align: center;
-            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
-            border: 1px solid #e5e9e7;
+            margin-bottom: 30px;
         }
 
-        /* Email Icon */
+        .section-heading h2 {
+            color: #0b4f3c;
+            font-size: 29px;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            color: #777;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background: white;
+            padding: 38px 25px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+            border: 1px solid #e5e9e7;
+            margin-bottom: 45px;
+        }
+
         .contact-icon {
             width: 65px;
             height: 65px;
@@ -91,23 +110,22 @@
 
         .contact-box h2 {
             color: #0b4f3c;
-            font-size: 28px;
+            font-size: 26px;
             margin-bottom: 12px;
         }
 
         .contact-box p {
             color: #666;
             font-size: 15px;
-            line-height: 1.6;
-            margin-bottom: 25px;
+            line-height: 1.7;
+            margin-bottom: 22px;
         }
 
-        /* Email Button */
         .email-link {
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            padding: 12px 20px;
+            padding: 13px 22px;
             background: #0b4f3c;
             color: white;
             text-decoration: none;
@@ -118,7 +136,116 @@
 
         .email-link:hover {
             background: #083d2f;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
+        }
+
+        /* Creator Section */
+        .creator-section {
+            background: white;
+            border-radius: 14px;
+            padding: 35px 25px;
+            text-align: center;
+            border: 1px solid #e5e9e7;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+            margin-bottom: 45px;
+        }
+
+        .creator-photo {
+            width: 155px;
+            height: 155px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #e1eee8;
+            padding: 3px;
+            margin-bottom: 18px;
+        }
+
+        .creator-section h2 {
+            color: #0b4f3c;
+            font-size: 25px;
+            margin-bottom: 8px;
+        }
+
+        .creator-role {
+            color: #0b8b62;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .creator-description {
+            max-width: 600px;
+            margin: auto;
+            color: #666;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        /* Social Media Section */
+        .social-section {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .social-section h2 {
+            color: #0b4f3c;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .social-section > p {
+            color: #777;
+            font-size: 15px;
+            margin-bottom: 25px;
+        }
+
+        .social-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .social-card {
+            background: white;
+            padding: 27px 15px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #333;
+            border: 1px solid #e5e9e7;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: 0.3s;
+        }
+
+        .social-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+        }
+
+        .social-card i {
+            font-size: 35px;
+            margin-bottom: 14px;
+        }
+
+        .social-card h3 {
+            font-size: 17px;
+            margin-bottom: 7px;
+        }
+
+        .social-card span {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .facebook i {
+            color: #1877F2;
+        }
+
+        .instagram i {
+            color: #E4405F;
+        }
+
+        .linkedin i {
+            color: #0A66C2;
         }
 
         /* Footer */
@@ -126,12 +253,12 @@
             text-align: center;
             background: #222;
             color: white;
-            padding: 16px;
+            padding: 18px;
             font-size: 13px;
-            margin-top: 80px;
+            margin-top: 65px;
         }
 
-        /* Mobile */
+        /* Mobile Responsive */
         @media (max-width: 600px) {
 
             header h1 {
@@ -142,12 +269,34 @@
                 margin: 35px auto;
             }
 
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
             .contact-box {
-                padding: 30px 20px;
+                padding: 30px 18px;
             }
 
             .contact-box h2 {
-                font-size: 24px;
+                font-size: 23px;
+            }
+
+            .creator-section {
+                padding: 30px 18px;
+            }
+
+            .creator-photo {
+                width: 130px;
+                height: 130px;
+            }
+
+            .social-container {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .social-card {
+                padding: 22px 15px;
             }
 
             .email-link {
@@ -170,10 +319,19 @@
         <a href="index.html">Home</a>
     </nav>
 
-    <!-- Contact -->
     <main class="contact-container">
 
-        <div class="contact-box">
+        <!-- Page Introduction -->
+        <div class="section-heading">
+            <h2>Get In Touch</h2>
+            <p>
+                Have questions, suggestions, or academic resources to share?
+                We'd love to hear from you.
+            </p>
+        </div>
+
+        <!-- Contact Section -->
+        <section class="contact-box">
 
             <div class="contact-icon">
                 <i class="fa-solid fa-envelope"></i>
@@ -191,13 +349,96 @@
                 info@gmail.com
             </a>
 
-        </div>
+        </section>
+
+        <!-- Creator Section -->
+        <section class="creator-section">
+
+            <!-- Replace creator.jpg with your actual photo filename -->
+            <img src=""
+                 alt="Creator of Student Academic Resource Archive"
+                 class="creator-photo">
+
+            <h2>Meet the Creator</h2>
+
+            <div class="creator-role">
+                Founder & Creator
+            </div>
+
+            <p class="creator-description">
+                Hello! I'm Nipan Kalita, a former student of Gauhati University from the Department of Library and Information Science.
+
+I am the creator of Student Academic Resource Archive. This platform was developed with the aim of helping students access useful academic resources, study materials, and educational information in one convenient place.
+
+Through this initiative, I hope to make academic information more accessible and support students in their learning and research journeys.
+
+Thank you for visiting and being part of this initiative.
+            </p>
+
+        </section>
+
+        <!-- Social Media Section -->
+        <section class="social-section">
+
+            <h2>Connect With Me</h2>
+
+            <p>
+                Follow me on social media and stay connected.
+            </p>
+
+            <div class="social-container">
+
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/YOUR_USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-card facebook">
+
+                    <i class="fa-brands fa-facebook"></i>
+
+                    <h3>Facebook</h3>
+
+                    <span>Visit my Facebook profile</span>
+
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/YOUR_USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-card instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                    <h3>Instagram</h3>
+
+                    <span>Follow me on Instagram</span>
+
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="social-card linkedin">
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <h3>LinkedIn</h3>
+
+                    <span>Connect with me professionally</span>
+
+                </a>
+
+            </div>
+
+        </section>
 
     </main>
 
     <!-- Footer -->
     <footer>
-        <p> &copy; 2026 Student Academic Resource Archive</p>
+        <p>&copy; 2026 Student Academic Resource Archive</p>
     </footer>
 
     <!-- Site Enhancements -->
